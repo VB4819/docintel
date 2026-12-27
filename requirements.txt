@@ -1,0 +1,13 @@
+langchain>=0.3,<0.4
+langchain-core>=0.3,<0.4
+langchain-text-splitters>=0.3,<0.4
+langchain-openai>=0.3,<0.4
+langchain-ollama>=0.3,<0.4
+langchain-huggingface>=0.3,<0.4
+sentence-transformers
+faiss-cpu
+rank-bm25
+numpy
+pypdf
+python-docx
+pytest
